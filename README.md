@@ -22,7 +22,7 @@ I own the compliance framework and cloud security posture across three SaaS prod
 - 🔐 **ISO 27001 / SOC 2 programs**, end to end — policy framework, vendor security reviews, audit scope, evidence
 - 🧠 **CIPHER** — a RAG-based GRC assistant (n8n + Qdrant + GPT-4o) that answers control questions from the policy corpus → [cipher.anmolseth.xyz](https://cipher.anmolseth.xyz)
 - ☁️ Cloud security posture and detection engineering across **GCP + AWS**
-- 📱 Vibe-coding Flutter side projects when nobody's looking
+- 📱 Vibe-coding side projects when nobody's looking
 
 <br>
 
@@ -86,5 +86,3 @@ I own the compliance framework and cloud security posture across three SaaS prod
 [![Instagram](https://img.shields.io/badge/Instagram-030712?style=flat-square&logo=instagram&logoColor=7C3AED)](https://instagram.com/_dabbing__panda)
 
 <br>
-
-<sub align="center">Banner is hand-written SVG + SMIL — no JS, no image, just paths. Source in <a href="./assets">/assets</a>.</sub>
