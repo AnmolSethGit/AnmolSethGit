@@ -1,21 +1,90 @@
-# 💫 About Me:
-🔭 I’m currently working on<br>Cloud Security implementations using Prisma Cloud, securing AWS environments, and building real-world detection use cases.<br><br>👯 I’m looking to collaborate on<br>Cybersecurity tools, cloud security projects, detection engineering, and open-source security automation.<br><br>🤝 I’m looking for help with<br>Advanced threat detection, Cortex XSOAR/XSIAM use cases, and scaling security in multi-cloud environments.<br><br>🌱 I’m currently learning<br>Cortex XSIAM, XSOAR automation, advanced cloud security architectures, and offensive security techniques.<br><br>💬 Ask me about<br>Cloud Security (AWS), Prisma Cloud, DevOps, Incident Response, and Detection Engineering.<br><br>⚡ Fun fact<br>I transitioned from Customer Success to deep technical security — now I think more like an attacker than a defender.
+<picture>
+  <source media="(prefers-color-scheme: dark)"  srcset="./assets/dark.svg?v=1">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light.svg?v=1">
+  <img alt="Anmol Seth — Information Security Engineer" src="./assets/dark.svg?v=1" width="100%">
+</picture>
 
+<br>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_dabbing__panda) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/anmolseth99) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:hello@anmolseth.xyz) 
+## `$ whoami`
 
-# 💻 Tech Stack:
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-black?style=for-the-badge&logo=sonarqube&logoColor=4E9BCD) ![Splunk](https://img.shields.io/badge/splunk-%23000000.svg?style=for-the-badge&logo=splunk&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
+Security engineer working where **GRC meets infrastructure** — I write the policy *and* the Terraform that enforces it.
 
+I own the compliance framework and cloud security posture across three SaaS products, which in practice means my week swings between an ISO 27001 control narrative and a 2 a.m. `kubectl describe pod`. I started in Customer Success and ended up thinking like an attacker. The detour turned out to be the point: most security failures are communication failures wearing a technical costume.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=radical)
+**B.Tech** in Computer Science & Engineering, specialising in **Cyber Security** → **MSc** in **Data Science**. Which is a long way of saying I like problems that are half threat model, half dataset.
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=AnmolSethGit&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<br>
 
----
-[![](https://visitcount.itsvg.in/api?id=AnmolSethGit&icon=0&color=0)](https://visitcount.itsvg.in)
+## `$ cat currently.md`
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- 🤖 **Autonomous SRE agent** — detects and remediates GCP incidents (GKE, Compute Engine, Cloud SQL), and provisions new infrastructure straight from a PRD
+- 🔐 **ISO 27001 / SOC 2 programs**, end to end — policy framework, vendor security reviews, audit scope, evidence
+- 🧠 **CIPHER** — a RAG-based GRC assistant (n8n + Qdrant + GPT-4o) that answers control questions from the policy corpus → [cipher.anmolseth.xyz](https://cipher.anmolseth.xyz)
+- ☁️ Cloud security posture and detection engineering across **GCP + AWS**
+- 📱 Vibe-coding Flutter side projects when nobody's looking
+
+<br>
+
+## `$ ls ~/ask-me-about`
+
+**Cloud security** (GCP, AWS) · **Detection engineering** · **ISO 27001, SOC 2, DPDP Act 2023** · **Incident response** · Turning compliance theatre into controls that actually run
+
+<br>
+
+## `$ stack --list`
+
+**Cloud & Infra**
+
+![GCP](https://img.shields.io/badge/Google_Cloud-0F172A?style=flat-square&logo=googlecloud&logoColor=22D3EE)
+![AWS](https://img.shields.io/badge/AWS-0F172A?style=flat-square&logo=amazonwebservices&logoColor=22D3EE)
+![Azure](https://img.shields.io/badge/Azure-0F172A?style=flat-square&logo=microsoftazure&logoColor=22D3EE)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-0F172A?style=flat-square&logo=kubernetes&logoColor=22D3EE)
+![Docker](https://img.shields.io/badge/Docker-0F172A?style=flat-square&logo=docker&logoColor=22D3EE)
+![Terraform](https://img.shields.io/badge/Terraform-0F172A?style=flat-square&logo=terraform&logoColor=22D3EE)
+![Nginx](https://img.shields.io/badge/Nginx-0F172A?style=flat-square&logo=nginx&logoColor=22D3EE)
+
+**Security & Compliance**
+
+![Prisma Cloud](https://img.shields.io/badge/Prisma_Cloud-0F172A?style=flat-square&logo=paloaltonetworks&logoColor=7C3AED)
+![Wazuh](https://img.shields.io/badge/Wazuh-0F172A?style=flat-square&logo=wazuh&logoColor=7C3AED)
+![Splunk](https://img.shields.io/badge/Splunk-0F172A?style=flat-square&logo=splunk&logoColor=7C3AED)
+![SonarQube](https://img.shields.io/badge/SonarQube-0F172A?style=flat-square&logo=sonarqubecloud&logoColor=7C3AED)
+![ISO 27001](https://img.shields.io/badge/ISO_27001-0F172A?style=flat-square&logo=iso&logoColor=7C3AED)
+![SOC 2](https://img.shields.io/badge/SOC_2-0F172A?style=flat-square&logo=amazoniam&logoColor=7C3AED)
+
+**Languages & Automation**
+
+![Python](https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=10B981)
+![Bash](https://img.shields.io/badge/Bash-0F172A?style=flat-square&logo=gnubash&logoColor=10B981)
+![PowerShell](https://img.shields.io/badge/PowerShell-0F172A?style=flat-square&logo=powershell&logoColor=10B981)
+![Dart](https://img.shields.io/badge/Flutter-0F172A?style=flat-square&logo=flutter&logoColor=10B981)
+![n8n](https://img.shields.io/badge/n8n-0F172A?style=flat-square&logo=n8n&logoColor=10B981)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0F172A?style=flat-square&logo=githubactions&logoColor=10B981)
+![Postgres](https://img.shields.io/badge/Postgres-0F172A?style=flat-square&logo=postgresql&logoColor=10B981)
+
+<br>
+
+## `$ git log --stat`
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=AnmolSethGit&show_icons=true&hide_border=true&hide_title=true&count_private=true&include_all_commits=true&bg_color=0F172A&icon_color=22D3EE&text_color=94A3B8&ring_color=7C3AED" alt="stats" />
+  <img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnmolSethGit&layout=compact&hide_border=true&hide_title=true&langs_count=8&bg_color=0F172A&title_color=22D3EE&text_color=94A3B8" alt="top languages" />
+</p>
+
+<p align="center">
+  <img width="90%" src="https://streak-stats.demolab.com?user=AnmolSethGit&hide_border=true&background=0F172A&stroke=1E293B&ring=22D3EE&fire=7C3AED&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=22D3EE&sideLabels=94A3B8&dates=64748B" alt="streak" />
+</p>
+
+<br>
+
+## `$ ping anmol`
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-030712?style=flat-square&logo=vercel&logoColor=F8FAFC)](https://anmolseth.xyz)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-030712?style=flat-square&logo=linkedin&logoColor=22D3EE)](https://linkedin.com/in/anmolseth99)
+[![Email](https://img.shields.io/badge/Email-030712?style=flat-square&logo=maildotru&logoColor=10B981)](mailto:hello@anmolseth.xyz)
+[![Instagram](https://img.shields.io/badge/Instagram-030712?style=flat-square&logo=instagram&logoColor=7C3AED)](https://instagram.com/_dabbing__panda)
+
+<br>
+
+<sub align="center">Banner is hand-written SVG + SMIL — no JS, no image, just paths. Source in <a href="./assets">/assets</a>.</sub>
